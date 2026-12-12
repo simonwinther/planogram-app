@@ -1,0 +1,11 @@
+services:
+  planogrammer:
+    build: .
+    ports:
+      - '127.0.0.1:6769:6769'
+    volumes:
+      - planogrammer-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  planogrammer-data:
